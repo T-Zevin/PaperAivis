@@ -10,18 +10,40 @@
 </p>
 
 <p align="center">
-  <a href="https://paperaivis.com/">访问官网</a>　·　<a href="https://paperaivis.com/help.html">常见问题</a>　·　<a href="./README.en.md">English</a>
+  <a href="https://paperaivis.com/">官网首页</a>　·　<a href="https://paperaivis.com/help.html">常见问题</a>　·　<a href="./README.en.md">English</a>
 </p>
+
+[![浅色模式下的 PaperAivis 首页，含检测、润色及示例报告入口](./homepage.png)](https://paperaivis.com/)
 
 ### 目录
 
-📖 **快速入门**　[报告解读](#01-从全文评分定位到原句)　[免费试用](#02-用一段摘要免费试用)　[提交论文](#03-上传论文与核对正文)
-
-📊 **检测报告**　[保留图表](#04-在原文中核对图表)　[费用计算](#05-参考文献与计费)　[下载报告](#06-查看进度与下载报告)
-
-✍️ **论文修改**　[学术润色](#07-用自己的模型润色论文)　[自查练习](#08-用十分钟自查论文)
-
-📌 **更多信息**　[隐私与联系](#09-隐私与使用支持)　[近期更新](#10-近期更新)
+<table>
+  <thead>
+    <tr><th width="460" align="left">🔍 检测与计费</th><th width="460" align="left">📝 报告与修改</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>01</code> <a href="#01-从全文评分定位到原句">报告解读</a></td>
+      <td><code>06</code> <a href="#06-查看进度与下载报告">下载报告</a></td>
+    </tr>
+    <tr>
+      <td><code>02</code> <a href="#02-用一段摘要免费试用">免费试用</a></td>
+      <td><code>07</code> <a href="#07-用自己的模型润色论文">学术润色</a></td>
+    </tr>
+    <tr>
+      <td><code>03</code> <a href="#03-上传论文与核对正文">上传论文</a></td>
+      <td><code>08</code> <a href="#08-用十分钟自查论文">自查练习</a></td>
+    </tr>
+    <tr>
+      <td><code>04</code> <a href="#04-在原文中核对图表">核对图表</a></td>
+      <td><code>09</code> <a href="#09-隐私与使用支持">隐私说明</a></td>
+    </tr>
+    <tr>
+      <td><code>05</code> <a href="#05-参考文献与计费">计费规则</a></td>
+      <td><code>10</code> <a href="#10-近期更新">近期更新</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <a name="从全文评分找到值得复核的一句话"></a>
 
@@ -63,9 +85,7 @@
 3. 点击「确认费用并检测」，核对应付金额为 **0 元**，再点「免费开始检测」。完成后从「检测报告」打开结果。
 
 <details>
-<summary><strong>查看首页和摘要提交界面</strong></summary>
-
-[![浅色模式下的 PaperAivis 首页，含检测、润色及示例报告入口](./homepage.png)](https://paperaivis.com/)
+<summary><strong>查看摘要提交界面</strong></summary>
 
 [![将中文练习摘要粘贴至检测页，页面显示 368 个非空白字符](./submission.png)](https://paperaivis.com/analyzer.html)
 

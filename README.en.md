@@ -10,18 +10,40 @@
 </p>
 
 <p align="center">
-  <a href="https://paperaivis.com/">Website</a>　·　<a href="https://paperaivis.com/help.html">FAQ</a>　·　<a href="./README.md">简体中文</a>
+  <a href="https://paperaivis.com/">Homepage</a>　·　<a href="https://paperaivis.com/help.html">FAQ</a>　·　<a href="./README.md">简体中文</a>
 </p>
+
+[![PaperAivis homepage in light mode with links to analysis, editing, and the sample report](./homepage.png)](https://paperaivis.com/)
 
 ### Contents
 
-📖 **Start**　[Scores](#01-read-the-sample-report)　[Free trial](#02-try-a-free-check)　[Upload](#03-upload-a-manuscript)
-
-📊 **Report**　[Figures](#04-check-figures-in-context)　[Pricing](#05-references-and-pricing)　[Downloads](#06-track-and-download-reports)
-
-✍️ **Revise**　[Editing](#07-edit-with-your-own-model)　[Practice](#08-a-10-minute-manuscript-review)
-
-📌 **More**　[Privacy and help](#09-privacy-and-support)　[Updates](#10-recent-updates)
+<table>
+  <thead>
+    <tr><th width="460" align="left">🔍 Detection</th><th width="460" align="left">📝 Reports</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>01</code> <a href="#01-read-the-sample-report">Sample</a></td>
+      <td><code>06</code> <a href="#06-track-and-download-reports">Downloads</a></td>
+    </tr>
+    <tr>
+      <td><code>02</code> <a href="#02-try-a-free-check">Free trial</a></td>
+      <td><code>07</code> <a href="#07-edit-with-your-own-model">AI editing</a></td>
+    </tr>
+    <tr>
+      <td><code>03</code> <a href="#03-upload-a-manuscript">Upload</a></td>
+      <td><code>08</code> <a href="#08-a-10-minute-manuscript-review">Review</a></td>
+    </tr>
+    <tr>
+      <td><code>04</code> <a href="#04-check-figures-in-context">Figures</a></td>
+      <td><code>09</code> <a href="#09-privacy-and-support">Support</a></td>
+    </tr>
+    <tr>
+      <td><code>05</code> <a href="#05-references-and-pricing">Pricing</a></td>
+      <td><code>10</code> <a href="#10-recent-updates">Updates</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <a name="from-a-document-score-to-one-sentence"></a>
 
@@ -63,9 +85,7 @@ Choose either version of this fictional library study. No personal manuscript or
 3. Click **确认费用并检测** (review the fee). Confirm that the amount is **CNY 0**, then click **免费开始检测** (start the free check). When processing finishes, open **检测报告** (reports).
 
 <details>
-<summary><strong>See the homepage and submission form</strong></summary>
-
-[![PaperAivis homepage in light mode with links to analysis, editing, and the sample report](./homepage.png)](https://paperaivis.com/)
+<summary><strong>See the submission form</strong></summary>
 
 [![The Chinese practice abstract in the analyzer with a count of 368 non-whitespace characters](./submission.png)](https://paperaivis.com/analyzer.html)
 
