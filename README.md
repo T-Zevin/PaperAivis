@@ -1,14 +1,16 @@
+<h1 align="center"><a href="https://paperaivis.com/"><img src="./paperaivis.png" width="44" height="44" align="middle" alt=""></a> PaperAivis</h1>
+
+<p align="center"><strong>专注于中英文学术文本检测与 AI 学术润色</strong></p>
+
 <p align="center">
-  <a href="https://paperaivis.com/"><img src="./paperaivis.png" width="84" alt="PaperAivis"></a>
+  <a href="https://paperaivis.com/analyzer.html"><img src="./badges/analyze-zh.png" width="134" height="30" alt="AIGC 开始检测"></a>
+  <a href="https://paperaivis.com/sample-report.html"><img src="./badges/report-zh.png" width="134" height="30" alt="DEMO 示例报告"></a>
+  <a href="https://paperaivis.com/humanizer.html"><img src="./badges/edit-zh.png" width="134" height="30" alt="AI 学术润色"></a>
+  <a href="https://paperaivis.com/models.html"><img src="./badges/models-zh.png" width="134" height="30" alt="API 模型配置"></a>
 </p>
 
 <p align="center">
-  <strong>PaperAivis 专注于中英文学术文本检测。</strong><br>
-  查看 AIGC 率和句段标注，按需润色原文。
-</p>
-
-<p align="center">
-  <a href="https://paperaivis.com/">访问官网</a>　·　<a href="https://paperaivis.com/sample-report.html">示例报告</a>　·　<a href="./README.en.md">English</a>
+  <a href="https://paperaivis.com/">访问官网</a>　·　<a href="https://paperaivis.com/help.html">常见问题</a>　·　<a href="./README.en.md">English</a>
 </p>
 
 ### 目录

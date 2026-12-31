@@ -1,14 +1,16 @@
+<h1 align="center"><a href="https://paperaivis.com/"><img src="./paperaivis.png" width="44" height="44" align="middle" alt=""></a> PaperAivis</h1>
+
+<p align="center"><strong>AI detection and editing for Chinese and English academic writing</strong></p>
+
 <p align="center">
-  <a href="https://paperaivis.com/"><img src="./paperaivis.png" width="84" alt="PaperAivis"></a>
+  <a href="https://paperaivis.com/analyzer.html"><img src="./badges/analyze-en.png" width="134" height="30" alt="AIGC Analyze"></a>
+  <a href="https://paperaivis.com/sample-report.html"><img src="./badges/report-en.png" width="134" height="30" alt="DEMO Report"></a>
+  <a href="https://paperaivis.com/humanizer.html"><img src="./badges/edit-en.png" width="134" height="30" alt="AI Edit text"></a>
+  <a href="https://paperaivis.com/models.html"><img src="./badges/models-en.png" width="134" height="30" alt="API Models"></a>
 </p>
 
 <p align="center">
-  <strong>PaperAivis checks Chinese and English academic writing for signs of AI use.</strong><br>
-  Review highlighted passages and edit with your own model.
-</p>
-
-<p align="center">
-  <a href="https://paperaivis.com/">Website</a>　·　<a href="https://paperaivis.com/sample-report.html">Sample report</a>　·　<a href="./README.md">简体中文</a>
+  <a href="https://paperaivis.com/">Website</a>　·　<a href="https://paperaivis.com/help.html">FAQ</a>　·　<a href="./README.md">简体中文</a>
 </p>
 
 ### Contents
