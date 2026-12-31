@@ -16,27 +16,17 @@
 
 PaperAivis helps authors review a manuscript before submission or revision. Jump from an overall score to a highlighted passage, read the surrounding sentences, and check the citations, data, and figures before deciding what to change. The website interface is in Chinese.
 
-<a href="https://paperaivis.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./homepage-dark.png">
-    <img src="./homepage.png" alt="PaperAivis homepage with links to analysis, editing, and a sample report.">
-  </picture>
-</a>
+[![PaperAivis homepage in light mode with links to analysis, editing, and the sample report](./homepage.png)](https://paperaivis.com/)
 
-## Recent updates in v1.9.2
+**Explore a report.** Open the [public sample](https://paperaivis.com/sample-report.html) to follow highlighted passages and check figures in context without uploading a manuscript.
 
-- **Light and dark modes.** The site opens in light mode on your first visit. Use the sun or moon icon in the top right to switch themes. Your browser remembers your choice. Report pages keep the original document colors, as do PDF and Word exports.
-- **Submission guidance.** The analyzer now shows submission instructions and detection steps by default. Check character limits, reference exclusions, and pricing before you upload.
-- **Side-by-side editing.** The original and revised text use matching fonts and spacing. Navigation and task details adapt to smaller screens.
-- **Article navigation.** Longer articles in the [help center](https://paperaivis.com/help.html) and [announcements](https://paperaivis.com/announcements.html) include a table of contents. On mobile, expand it to jump to a section.
+**Try a free check.** Download the [English abstract](./example-en.txt) or [Chinese abstract](./example-zh.txt) and open the [analyzer](https://paperaivis.com/analyzer.html). Each abstract qualifies for a free check when submitted separately. No model API key is required.
 
-## Explore a report
+## From a document score to one sentence
 
-Open the [public sample report](https://paperaivis.com/sample-report.html) and click **第 20 句** (sentence 20) under **检测结果解读** (interpreting the results). The report takes you to the introduction. The selected sentence appears in yellow, with its score on the right. Use **上一句段** and **下一句段** to read the surrounding passages and check whether the cited studies support the summary.
+Why does the same report show **6%, 0.3%, and 41%**? In this sample paper about measuring wafer dicing grooves, the three numbers refer to the manuscript as a whole, the length of flagged passages, and a single passage.
 
-[![Sentence 20 highlighted in the manuscript, with a passage score of 41% and a document score of 6%.](./sentence.png)](https://paperaivis.com/sample-report.html)
-
-The report shows three percentages for this manuscript.
+[![Overview showing the document score, share of flagged characters, and highest passage score](./overview.png)](https://paperaivis.com/sample-report.html)
 
 | Example | What it measures |
 | --- | --- |
@@ -44,17 +34,23 @@ The report shows three percentages for this manuscript.
 | **0.3%** | The share of analyzed characters in passages flagged for priority review. Here, 174 of 62,702 characters fall in that group. |
 | **41%** | The score for sentence 20, the highest passage score in this example. |
 
-Use these figures to decide where to start reading. They cannot establish how much text an author wrote with AI.
+Open the [public sample report](https://paperaivis.com/sample-report.html) and click **第 20 句** (sentence 20) under **检测结果解读** (interpreting the results). The report takes you to the introduction. The selected sentence appears in yellow, with its score on the right. Use **上一句段** and **下一句段** to read the surrounding passages and check whether the cited studies support the summary.
 
-## Try a short abstract
+[![Sentence 20 highlighted in the manuscript, with a passage score of 41% and a document score of 6%.](./sentence.png)](https://paperaivis.com/sample-report.html)
 
-Both practice abstracts describe the same fictional library study. Either one fits within the free tier.
+The highlighted sentence summarizes three measurement problems. Check whether the cited studies address the location of the groove, the amount of material removed, and the extent of surrounding damage. If the wording is precise and the evidence supports the claim, keeping the original sentence may be the best choice.
 
-[English abstract · 758 characters](./example-en.txt) · [Chinese abstract · 368 characters](./example-zh.txt)
+**What can a score tell you?** The score reflects patterns in the text. It cannot establish how many words an author wrote with AI or predict the similarity score from a plagiarism checker.
 
-1. Sign in to the [analyzer](https://paperaivis.com/analyzer.html), review and accept the terms, then upload one TXT file or paste its contents.
-2. Click **确认费用并检测** (review the fee), check that the amount is **CNY 0**, then click **免费开始检测** (start the free check).
-3. Open a passage in the report and check the timing, numbers, and conclusions against the surrounding text.
+## Run your first check with a practice abstract
+
+Both abstracts describe the same fictional library study. The English version contains **758** non-whitespace characters and the Chinese version contains **368**.
+
+1. Sign in to the [analyzer](https://paperaivis.com/analyzer.html) and review and accept the terms. The title, author, and affiliation fields are optional.
+2. Upload one TXT file or paste the abstract into **论文正文** (manuscript text). Check the first and last paragraphs and the character count in the top right.
+3. Click **确认费用并检测** (review the fee). Confirm that the amount is **CNY 0**, then click **免费开始检测** (start the free check). When processing finishes, open **检测报告** (reports).
+
+[![The Chinese practice abstract in the analyzer with a count of 368 non-whitespace characters](./submission.png)](https://paperaivis.com/analyzer.html)
 
 Here is a question to keep in mind as you review the text. A library moved closing time from 9 p.m. to 11 p.m., but observers only counted readers at 8 p.m. Would you accept an edit saying that more students used the room after 9 p.m.?
 
@@ -65,30 +61,71 @@ The observations support a narrower claim. More seats were occupied at 8 p.m. af
 
 </details>
 
-## Keep figures in context
+## Check figures and costs before submitting a full paper
 
-**Upload a DOCX file to preserve figures, tables, and formatting.** Check the image and table counts and the layout status under **原稿检查** (document check). PaperAivis reads PDF, DOC, TXT, and pasted content as plain text.
+### Which file preserves figures and tables?
+
+**Use the original DOCX when layout matters.** After the document loads, check the image count, table count, and layout status under **原稿检查** (document check). If the counts differ, inspect the original file first. Text inside images may be missed, so include essential data in the body or in editable tables.
+
+PaperAivis reads TXT, DOC, PDF, and pasted content as plain text. If a scanned PDF has no extractable text, use an editable copy of the manuscript.
 
 Figure 1 in the sample stays next to its caption. You can compare the labels for groove width and depth with the wording in the manuscript.
 
 [![Figure 1 in the sample report, with groove dimensions, edge damage, and the original caption.](./figure.png)](https://paperaivis.com/sample-report.html)
 
-- **Before submitting**, open **预览排除内容** to check which references were excluded. They remain visible in the report and are excluded from analysis and billing.
-- **Once payment is confirmed**, analysis starts automatically. You can close the page and return to [My tasks](https://paperaivis.com/account.html#tasks) to check progress.
-- **After completion**, download a PDF, Word, or interactive HTML report. PaperAivis prepares the PDF in the background and reuses the same file for repeat downloads. New reports are available for **48 hours** from completion.
+### How are references excluded?
+
+Open **预览排除内容** (preview exclusions) to check where the bibliography starts and ends. Make sure any appendices and acknowledgments that follow it are still included. If the boundaries look wrong, check the headings and reference formatting before uploading again. Excluded references remain visible in the report and are omitted from analysis and billing.
+
+**Example.** A manuscript has 14,222 non-whitespace characters. Excluding 3,483 characters of references leaves 10,739 billable characters. Eleven units of 1,000 characters cost **CNY 7.70**.
+
+| Characters analyzed | Fee |
+| --- | --- |
+| 300–1,000 | Free |
+| 1,001–2,000 | CNY 1.40 |
+| 10,000 | CNY 7.00 |
+| 10,739 | CNY 7.70 |
+
+Each submission accepts 300–150,000 characters in Chinese, English, or both. Letters, digits, and punctuation count. Spaces do not. Above 1,000 characters, the full count rounds up to the next thousand at CNY 0.70 per thousand. The count may differ from Word’s word count. Check the quote before submitting and see the [billing details](https://paperaivis.com/service.html#billing).
+
+## Track a task and download the report
+
+Analysis starts once payment is confirmed. You can close the page and return to [My tasks](https://paperaivis.com/account.html#tasks) to find your task ID, payment status, and progress. Check the title and analysis time before comparing revisions.
+
+| Format | When to use it |
+| --- | --- |
+| Web or HTML | Jump between passages and the manuscript online or in the downloaded interactive report |
+| Word | Edit the manuscript and add comments |
+| PDF | Archive or print a copy |
+
+PaperAivis prepares the PDF in the background when the analysis finishes. Once ready, the same file is reused for repeat downloads. **Reports remain online for 48 hours after completion.** Viewing or downloading a report does not extend that window.
 
 ## Edit with your own model
 
-Connect your API in [model settings](https://paperaivis.com/models.html), select a model, and click **测试并保存配置** (test and save). In the [academic editor](https://paperaivis.com/humanizer.html), review the text you are authorizing and click **开始润色** (start editing). With your permission, PaperAivis sends the selected text to your chosen provider.
+**PaperAivis charges no editing fee.** Your model provider bills your API account for usage. Detection alone requires no API key.
 
-Compare the draft with the original, paying particular attention to numbers, terminology, citations, and conclusions. Download the result as Word or TXT. When the edited paragraphs align with the source DOCX, the Word export keeps the original figures and formatting. A plain-text Word option is also available. If you request another check, the selected revision is saved separately from the original.
+1. **Connect a model.** Open [model settings](https://paperaivis.com/models.html), select a provider, enter your API key, and choose a model from the returned list. A short test may incur a charge. Confirm the test and click **测试并保存配置** (test and save).
+2. **Choose what to send.** Open the [academic editor](https://paperaivis.com/humanizer.html), check the active connection, and paste a passage or upload a file. Authorize the transfer and click **开始润色** (start editing).
+3. **Compare the drafts.** Verify numbers, observation times, and citations. Then check technical terms and any limits on the conclusions. The screenshot uses the Chinese practice abstract and a manually edited version to illustrate the two panes.
 
-## Pricing and privacy
+[![The original practice abstract and a manual revision side by side, with Word and TXT download options](./editor.png)](https://paperaivis.com/humanizer.html)
 
-- **Detection** accepts 300–150,000 characters in Chinese, English, or both. Checks covering **300–1,000 non-whitespace characters are free**. Above 1,000, the entire billable count is rounded up to the next thousand at CNY 0.70 per thousand. For example, 10,739 billable characters cost CNY 7.70. English text is counted by character.
-- **Editing** carries no platform fee. Your model provider bills API usage. Detection requires no model API key.
-- **PaperAivis runs detection on its own servers.** Under the [privacy policy](https://paperaivis.com/privacy.html), uploaded manuscripts are excluded from model training and paper databases. Please remove identifying details before emailing support.
+In the library study, average occupancy at 8 p.m. rose from 42 to 57 in Room A, an increase of 15. Room B gained 9. “The increase was six seats greater in Room A” preserves the comparison. “Room A gained six seats” changes the finding.
 
-[Billing details](https://paperaivis.com/service.html#billing) · [Help center](https://paperaivis.com/help.html) · [Email the team](mailto:paperaivis@yeah.net)
+- **Export the revision.** Keep paragraphs and tables in their original structure. When the edited paragraphs align with the source DOCX, the Word export can preserve figures and layout. You can also export plain text in Word or TXT.
+- **Review the changes.** Starting from your own unexpired report lets you authorize an optional internal check. This produces no new report and may incur model charges. For a separate report, select **检测此版本** (check this version) and review the quote before submitting. The revision is saved separately.
 
-This repository contains a user guide and practice abstracts. Detection and editing run on the [PaperAivis website](https://paperaivis.com/).
+## Privacy and support
+
+PaperAivis runs detection on its own servers. Under the [privacy policy](https://paperaivis.com/privacy.html), uploaded manuscripts are excluded from model training and paper databases. Editing sends the text you authorize through PaperAivis to your chosen provider. Before submitting unpublished work, check the requirements of your institution and coauthors.
+
+For help with uploads, payments, or downloads, email [paperaivis@yeah.net](mailto:paperaivis@yeah.net) with your task ID, the time of the issue, and a redacted screenshot. Please keep passwords, API keys, and manuscripts out of support emails.
+
+## Recent updates in v1.9.2
+
+- **Light and dark modes.** The site opens in light mode on your first visit. Use the sun or moon icon in the top right to switch themes. Your browser remembers your choice. Report pages keep the original document colors, as do PDF and Word exports.
+- **Submission guidance.** The analyzer now shows submission instructions and detection steps by default. Check character limits, reference exclusions, and pricing before you upload.
+- **Side-by-side editing.** The original and revised text use matching fonts and spacing. Navigation and task details adapt to smaller screens.
+- **Article navigation.** Longer articles in the [help center](https://paperaivis.com/help.html) and [announcements](https://paperaivis.com/announcements.html) include a table of contents. On mobile, expand it to jump to a section.
+
+This repository contains the product guide and practice abstracts. Detection and editing run on the [PaperAivis website](https://paperaivis.com/).
