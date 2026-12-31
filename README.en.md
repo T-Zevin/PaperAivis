@@ -16,6 +16,16 @@
 
 PaperAivis helps authors review a manuscript before submission or revision. Jump from an overall score to a highlighted passage, read the surrounding sentences, and check the citations, data, and figures before deciding what to change. The website interface is in Chinese.
 
+## Contents
+
+| Analysis and upload | Review and support |
+| --- | --- |
+| [Report scores](#from-a-document-score-to-one-sentence) | [Report downloads](#track-a-task-and-download-the-report) |
+| [Free trial](#run-your-first-check-with-a-practice-abstract) | [Academic editing](#edit-with-your-own-model) |
+| [Full manuscripts](#check-figures-and-costs-before-submitting-a-full-paper) | [10-minute review](#a-10-minute-manuscript-review) |
+| [Figures and tables](#which-file-preserves-figures-and-tables) | [Privacy and help](#privacy-and-support) |
+| [References and fees](#how-are-references-excluded) | [Recent updates](#recent-updates-in-v192) |
+
 [![PaperAivis homepage in light mode with links to analysis, editing, and the sample report](./homepage.png)](https://paperaivis.com/)
 
 **Explore a report.** Open the [public sample](https://paperaivis.com/sample-report.html) to follow highlighted passages and check figures in context without uploading a manuscript.
@@ -42,6 +52,8 @@ The highlighted sentence summarizes three measurement problems. Check whether th
 
 **What can a score tell you?** The score reflects patterns in the text. It cannot establish how many words an author wrote with AI or predict the similarity score from a plagiarism checker.
 
+[↑ Back to contents](#contents)
+
 ## Run your first check with a practice abstract
 
 Both abstracts describe the same fictional library study. The English version contains **758** non-whitespace characters and the Chinese version contains **368**.
@@ -61,7 +73,11 @@ The observations support a narrower claim. More seats were occupied at 8 p.m. af
 
 </details>
 
+[↑ Back to contents](#contents)
+
 ## Check figures and costs before submitting a full paper
+
+After uploading, check the title, abstract, main text, and final paragraph. If appendices or acknowledgments follow the references, make sure the exclusions stop at the end of the bibliography.
 
 ### Which file preserves figures and tables?
 
@@ -75,7 +91,7 @@ Figure 1 in the sample stays next to its caption. You can compare the labels for
 
 ### How are references excluded?
 
-Open **预览排除内容** (preview exclusions) to check where the bibliography starts and ends. Make sure any appendices and acknowledgments that follow it are still included. If the boundaries look wrong, check the headings and reference formatting before uploading again. Excluded references remain visible in the report and are omitted from analysis and billing.
+Open **预览排除内容** (preview exclusions) to check where the bibliography starts and ends. If the boundaries look wrong, check the headings and reference formatting before uploading again. Excluded references remain visible in the report and are omitted from analysis and billing.
 
 **Example.** A manuscript has 14,222 non-whitespace characters. Excluding 3,483 characters of references leaves 10,739 billable characters. Eleven units of 1,000 characters cost **CNY 7.70**.
 
@@ -88,6 +104,8 @@ Open **预览排除内容** (preview exclusions) to check where the bibliography
 
 Each submission accepts 300–150,000 characters in Chinese, English, or both. Letters, digits, and punctuation count. Spaces do not. Above 1,000 characters, the full count rounds up to the next thousand at CNY 0.70 per thousand. The count may differ from Word’s word count. Check the quote before submitting and see the [billing details](https://paperaivis.com/service.html#billing).
 
+[↑ Back to contents](#contents)
+
 ## Track a task and download the report
 
 Analysis starts once payment is confirmed. You can close the page and return to [My tasks](https://paperaivis.com/account.html#tasks) to find your task ID, payment status, and progress. Check the title and analysis time before comparing revisions.
@@ -99,6 +117,8 @@ Analysis starts once payment is confirmed. You can close the page and return to 
 | PDF | Archive or print a copy |
 
 PaperAivis prepares the PDF in the background when the analysis finishes. Once ready, the same file is reused for repeat downloads. **Reports remain online for 48 hours after completion.** Viewing or downloading a report does not extend that window.
+
+[↑ Back to contents](#contents)
 
 ## Edit with your own model
 
@@ -115,11 +135,34 @@ In the library study, average occupancy at 8 p.m. rose from 42 to 57 in Room A, 
 - **Export the revision.** Keep paragraphs and tables in their original structure. When the edited paragraphs align with the source DOCX, the Word export can preserve figures and layout. You can also export plain text in Word or TXT.
 - **Review the changes.** Starting from your own unexpired report lets you authorize an optional internal check. This produces no new report and may incur model charges. For a separate report, select **检测此版本** (check this version) and review the quote before submitting. The revision is saved separately.
 
+[↑ Back to contents](#contents)
+
+## A 10-minute manuscript review
+
+Try this on your own or with a research group. All you need is this guide and the [public report](https://paperaivis.com/sample-report.html). You can leave your manuscript on your computer.
+
+1. **2 minutes to check a quote.** Use the [billing example](#how-are-references-excluded) to explain why a manuscript with 14,222 characters costs CNY 7.70. Which characters did the system exclude, and when did it round up?
+2. **5 minutes to check a sentence and a figure.** Find [sentence 20](#from-a-document-score-to-one-sentence) among the 451 scored passages in the sample. What do the 6% document score and the 41% passage score tell you? Then locate the two dimension lines for groove width and depth in [Figure 1](#which-file-preserves-figures-and-tables).
+3. **3 minutes to spot an added assumption.** The draft says, “The measurements under the two lighting conditions were 0.8 mm and 1.3 mm.” The revision says, “Compared with standard lighting, the measurement increased from 0.8 mm to 1.3 mm.” Both numbers survived the edit. Would you accept it?
+
+<details>
+<summary>Check the assumptions in the revision</summary>
+
+The revision names standard lighting as the baseline and describes a directional change. The draft establishes neither point. Check the methods, group labels, and original figure. If the evidence is missing, keep the two measurements side by side.
+
+</details>
+
+For a thesis, check that the abstract stays within the scope of the study. For a journal revision, match group labels, time points, and units to the figure captions. When several authors edit a manuscript, use the annotated Word report to agree on terminology and record comments.
+
+[↑ Back to contents](#contents)
+
 ## Privacy and support
 
 PaperAivis runs detection on its own servers. Under the [privacy policy](https://paperaivis.com/privacy.html), uploaded manuscripts are excluded from model training and paper databases. Editing sends the text you authorize through PaperAivis to your chosen provider. Before submitting unpublished work, check the requirements of your institution and coauthors.
 
 For help with uploads, payments, or downloads, email [paperaivis@yeah.net](mailto:paperaivis@yeah.net) with your task ID, the time of the issue, and a redacted screenshot. Please keep passwords, API keys, and manuscripts out of support emails.
+
+[↑ Back to contents](#contents)
 
 ## Recent updates in v1.9.2
 
@@ -129,3 +172,5 @@ For help with uploads, payments, or downloads, email [paperaivis@yeah.net](mailt
 - **Article navigation.** Longer articles in the [help center](https://paperaivis.com/help.html) and [announcements](https://paperaivis.com/announcements.html) include a table of contents. On mobile, expand it to jump to a section.
 
 This repository contains the product guide and practice abstracts. Detection and editing run on the [PaperAivis website](https://paperaivis.com/).
+
+[↑ Back to contents](#contents)
