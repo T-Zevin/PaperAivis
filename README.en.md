@@ -16,7 +16,19 @@
 
 PaperAivis helps authors review a manuscript before submission or revision. Jump from an overall score to a highlighted passage, read the surrounding sentences, and check the citations, data, and figures before deciding what to change. The website interface is in Chinese.
 
-[![PaperAivis homepage with links to manuscript analysis, academic editing, and the sample report. Click to visit the website.](./homepage.png)](https://paperaivis.com/)
+<a href="https://paperaivis.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./homepage-dark.png">
+    <img src="./homepage.png" alt="PaperAivis homepage with links to analysis, editing, and a sample report.">
+  </picture>
+</a>
+
+## Recent updates in v1.9.2
+
+- **Light and dark modes.** The site opens in light mode on your first visit. Use the sun or moon icon in the top right to switch themes. Your browser remembers your choice. Report pages keep the original document colors, as do PDF and Word exports.
+- **Submission guidance.** The analyzer now shows submission instructions and detection steps by default. Check character limits, reference exclusions, and pricing before you upload.
+- **Side-by-side editing.** The original and revised text use matching fonts and spacing. Navigation and task details adapt to smaller screens.
+- **Article navigation.** Longer articles in the [help center](https://paperaivis.com/help.html) and [announcements](https://paperaivis.com/announcements.html) include a table of contents. On mobile, expand it to jump to a section.
 
 ## Explore a report
 
@@ -63,7 +75,7 @@ Figure 1 in the sample stays next to its caption. You can compare the labels for
 
 - **Before submitting**, open **预览排除内容** to check which references were excluded. They remain visible in the report and are excluded from analysis and billing.
 - **Once payment is confirmed**, analysis starts automatically. You can close the page and return to [My tasks](https://paperaivis.com/account.html#tasks) to check progress.
-- **After completion**, download a PDF, Word, or interactive HTML report. New reports are available for **48 hours** from completion.
+- **After completion**, download a PDF, Word, or interactive HTML report. PaperAivis prepares the PDF in the background and reuses the same file for repeat downloads. New reports are available for **48 hours** from completion.
 
 ## Edit with your own model
 
