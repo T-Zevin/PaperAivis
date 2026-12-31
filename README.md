@@ -1,16 +1,25 @@
-<a href="https://paperaivis.com/"><img src="./cover-zh.png" alt="PaperAivis · 一杯奶茶钱检测AIGC率 · 中英文论文检测与 AI 学术润色" width="100%"></a>
+<p align="center">
+  <a href="https://paperaivis.com/"><img src="./paperaivis.png" width="84" alt="PaperAivis"></a>
+</p>
 
-<p align="center"><a href="https://paperaivis.com/"><strong>官网</strong></a>　<a href="https://paperaivis.com/sample-report.html"><strong>示例报告</strong></a>　<a href="https://paperaivis.com/analyzer.html"><strong>检测</strong></a>　<a href="https://paperaivis.com/humanizer.html"><strong>润色</strong></a>　<a href="./README.en.md"><strong>English</strong></a></p>
+<p align="center">
+  <strong>PaperAivis 专注于中英文学术文本检测。</strong><br>
+  查看 AIGC 率和句段标注，按需润色原文。
+</p>
 
-**PaperAivis** 帮你在投稿前定位值得复核的句段。点开标注，就能回到原文核对数据、引用和图表。需要润色时，可以接入自己的模型 API，逐段对照修改。
+<p align="center">
+  <a href="https://paperaivis.com/">访问官网</a>　·　<a href="https://paperaivis.com/sample-report.html">示例报告</a>　·　<a href="./README.en.md">English</a>
+</p>
 
-<p align="center"><strong>300–1,000 字符免费</strong><br>每千字符 0.70 元　·　1 万计费字符 7 元</p>
+### 目录
 
-<h3 align="center">目录</h3>
+📖 **快速入门**　[报告解读](#01-从全文评分定位到原句)　[免费试用](#02-用一段摘要免费试用)　[提交论文](#03-上传论文与核对正文)
 
-<p align="center"><a href="#01-从全文评分定位到原句">报告解读</a>　<a href="#02-用一段摘要免费试用">免费试用</a>　<a href="#03-上传论文与核对正文">论文提交</a><br>
-<a href="#04-在原文中核对图表">图表保留</a>　<a href="#05-参考文献与计费">费用计算</a>　<a href="#06-查看进度与下载报告">下载报告</a>　<a href="#07-用自己的模型润色论文">学术润色</a><br>
-<a href="#08-用十分钟自查论文">自查练习</a>　<a href="#09-隐私与使用支持">隐私与支持</a>　<a href="#10-近期更新">近期更新</a></p>
+📊 **检测报告**　[保留图表](#04-在原文中核对图表)　[费用计算](#05-参考文献与计费)　[下载报告](#06-查看进度与下载报告)
+
+✍️ **论文修改**　[学术润色](#07-用自己的模型润色论文)　[自查练习](#08-用十分钟自查论文)
+
+📌 **更多信息**　[隐私与联系](#09-隐私与使用支持)　[近期更新](#10-近期更新)
 
 <a name="从全文评分找到值得复核的一句话"></a>
 

@@ -1,16 +1,25 @@
-<a href="https://paperaivis.com/"><img src="./cover-en.png" alt="PaperAivis · Check your paper for AI writing for the price of a milk tea" width="100%"></a>
+<p align="center">
+  <a href="https://paperaivis.com/"><img src="./paperaivis.png" width="84" alt="PaperAivis"></a>
+</p>
 
-<p align="center"><a href="https://paperaivis.com/"><strong>Website</strong></a>　<a href="https://paperaivis.com/sample-report.html"><strong>Report</strong></a>　<a href="https://paperaivis.com/analyzer.html"><strong>Analyze</strong></a>　<a href="https://paperaivis.com/humanizer.html"><strong>Edit</strong></a>　<a href="./README.md"><strong>中文</strong></a></p>
+<p align="center">
+  <strong>PaperAivis checks Chinese and English academic writing for signs of AI use.</strong><br>
+  Review highlighted passages and edit with your own model.
+</p>
 
-**PaperAivis** helps you review Chinese and English manuscripts before submission. Follow highlighted passages back to the original text, check figures and citations, and compare edits from your own model. The interface is in Chinese.
+<p align="center">
+  <a href="https://paperaivis.com/">Website</a>　·　<a href="https://paperaivis.com/sample-report.html">Sample report</a>　·　<a href="./README.md">简体中文</a>
+</p>
 
-<p align="center"><strong>300–1,000 characters free</strong><br>CNY 0.70 per 1,000 · CNY 7 for 10,000</p>
+### Contents
 
-<h3 align="center">Contents</h3>
+📖 **Start**　[Scores](#01-read-the-sample-report)　[Free trial](#02-try-a-free-check)　[Upload](#03-upload-a-manuscript)
 
-<p align="center"><a href="#01-read-the-sample-report">Scores</a>　<a href="#02-try-a-free-check">Free trial</a>　<a href="#03-upload-a-manuscript">Upload</a><br>
-<a href="#04-check-figures-in-context">Figures</a>　<a href="#05-references-and-pricing">Pricing</a>　<a href="#06-track-and-download-reports">Downloads</a>　<a href="#07-edit-with-your-own-model">Editing</a><br>
-<a href="#08-a-10-minute-manuscript-review">Practice</a>　<a href="#09-privacy-and-support">Support</a>　<a href="#10-recent-updates">Updates</a></p>
+📊 **Report**　[Figures](#04-check-figures-in-context)　[Pricing](#05-references-and-pricing)　[Downloads](#06-track-and-download-reports)
+
+✍️ **Revise**　[Editing](#07-edit-with-your-own-model)　[Practice](#08-a-10-minute-manuscript-review)
+
+📌 **More**　[Privacy and help](#09-privacy-and-support)　[Updates](#10-recent-updates)
 
 <a name="from-a-document-score-to-one-sentence"></a>
 
